@@ -1,0 +1,11 @@
+{
+  "name": "acuasan-fullstack-vue3",
+  "version": "3.0.0",
+  "description": "Sistema de Archivo Digital ACUASAN E.S.P. - Frontend SPA Vue 3 + Vue Router & Backend MVC Express + MongoDB Atlas",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev:backend": "node backend/src/server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}

@@ -1,0 +1,25 @@
+<svg width="460" height="120" viewBox="0 0 460 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoWG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00C4FF"></stop>
+      <stop offset="50%" stop-color="#0266B3"></stop>
+      <stop offset="100%" stop-color="#003B73"></stop>
+    </linearGradient>
+    <linearGradient id="logoLG" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"></stop>
+      <stop offset="50%" stop-color="#10B981"></stop>
+      <stop offset="100%" stop-color="#34D399"></stop>
+    </linearGradient>
+  </defs>
+  <g transform="translate(15,10)">
+    <circle cx="50" cy="50" r="45" fill="#0266B3" opacity="0.08"></circle>
+    <path d="M50,8 C50,8 20,48 20,70 C20,86.5 33.5,100 50,100 C66.5,100 80,86.5 80,70 C80,48 50,8 50,8Z" fill="url(#logoWG)"></path>
+    <path d="M50,18 C50,18 28,52 28,70 C28,82 38,92 50,92 C42,88 36,78 36,68 C36,52 50,30 50,18Z" fill="#FFF" opacity="0.38"></path>
+    <path d="M38,62 C45,50 65,48 76,58 C85,67 78,85 64,92 C56,86 48,76 38,62Z" fill="url(#logoLG)"></path>
+    <circle cx="42" cy="40" r="3.5" fill="#FFF" opacity="0.85"></circle>
+  </g>
+  <text x="130" y="52" font-family="Outfit, sans-serif" font-weight="900" font-size="46" fill="#0266B3">ACUASAN</text>
+  <text x="368" y="36" font-family="Outfit, sans-serif" font-weight="800" font-size="16" fill="#10B981">E.S.P.</text>
+  <text x="132" y="78" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" fill="#64748B" letter-spacing="2">SAN GIL • SANTANDER</text>
+  <text x="132" y="98" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13.5" fill="#0EA5E9">ACUEDUCTO • ALCANTARILLADO • ASEO</text>
+</svg>

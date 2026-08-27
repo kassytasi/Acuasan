@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+*/node_modules/
+package-lock.json
+
+# Builds
+dist/
+*/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entorno local (proteger secretos)
+.env.local
+.env.*.local

@@ -1,0 +1,38 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "123",
+    "email": "admin@acuasan.com",
+    "alternateEmail": "nathaa1023@gmail.com",
+    "role": "administrador",
+    "name": "Administrador Principal",
+    "createdAt": "2026-08-27T12:00:00.000Z"
+  },
+  "nathalia": {
+    "username": "nathalia",
+    "password": "123",
+    "email": "nathalia@acuasan.com",
+    "alternateEmail": "nathaa1023@acuasan.com",
+    "role": "administrador",
+    "name": "Nathalia Rueda",
+    "createdAt": "2026-08-27T12:00:00.000Z"
+  },
+  "archivo": {
+    "username": "archivo",
+    "password": "456",
+    "email": "archivo@acuasan.com",
+    "alternateEmail": "Almacen@Acuasan.gou.com",
+    "role": "secretaria",
+    "name": "Secretaría de Archivo Digital",
+    "createdAt": "2026-08-27T12:00:00.000Z"
+  },
+  "1010101010103": {
+    "name": "Nathalia Rueda",
+    "username": "1010101010103",
+    "email": "nathaa1023@acuasan.com",
+    "alternateEmail": "nathaa1023@gmail.com",
+    "role": "administrador",
+    "password": "123",
+    "createdAt": "2026-08-27T21:40:56.460Z"
+  }
+}
